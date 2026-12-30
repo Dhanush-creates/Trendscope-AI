@@ -1,0 +1,1 @@
+# Trendscope-AI
